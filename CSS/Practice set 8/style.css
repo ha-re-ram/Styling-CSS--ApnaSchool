@@ -1,0 +1,18 @@
+.loader{
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    border: 10px solid red; /* Light grey */
+    border-top: 10px solid #3498db; /* Blue */
+    animation: spin 3s ease-in-out infinite;
+
+}
+
+@keyframes spin {
+    0% { 
+        transform: rotate(0deg); 
+    }
+    100% { 
+          transform: rotate(360deg); 
+    }
+}
